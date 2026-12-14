@@ -16,10 +16,10 @@
 * **[Project Three](https://github.com/yourusername/project-three)** — [What it does and key tech used]
 
 ### Stack
-* **Languages:** [e.g., Go, TypeScript, Python, SQL]
-* **Frameworks & Tools:** [e.g., Spring Boot, React, Docker, PostgreSQL]
+* **Languages:** [e.g., Java, TypeScript, Python, SQL]
+* **Frameworks & Tools:** [e.g., Spring Boot, Angular, React, Docker, PostgreSQL]
 * **Focus Areas:** [e.g., Distributed Systems, Backend APIs, Data/AI]
 
 ### Contact
-* **Email:** [your.email@example.com](mailto:your.email@example.com)
-* **Links:** [Portfolio](https://your-portfolio.com) · [LinkedIn](https://linkedin.com/in/your-handle)
+* **Email:** [lay.mengly@gmail.com](mailto:lay.mengly@gmail.com)
+* **Links:** [Portfolio](https://lay.mengly.me) · [LinkedIn]([https://linkedin.com/in/your-handle](https://www.linkedin.com/in/lay-mengly-4378677b/))
