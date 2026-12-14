@@ -11,9 +11,7 @@
 ---
 
 ### Selected Work
-* **[Project One](https://github.com/yourusername/project-one)** — [What it does and key tech used]
-* **[Project Two](https://github.com/yourusername/project-two)** — [What it does and key tech used]
-* **[Project Three](https://github.com/yourusername/project-three)** — [What it does and key tech used]
+* **[Project One]([https://github.com/yourusername/project-one](https://github.com/laymengly/money-tracker-bot)** — [Your expend report is on your hand]
 
 ### Stack
 * **Languages:** [e.g., Java, TypeScript, Python, SQL]
@@ -22,4 +20,4 @@
 
 ### Contact
 * **Email:** [lay.mengly@gmail.com](mailto:lay.mengly@gmail.com)
-* **Links:** [Portfolio](https://lay.mengly.me) · [LinkedIn]([https://linkedin.com/in/your-handle](https://www.linkedin.com/in/lay-mengly-4378677b/))
+* **Links:** [Portfolio](https://lay.mengly.me) · [LinkedIn]([https://www.linkedin.com/in/lay-mengly-4378677b](https://www.linkedin.com/in/lay-mengly-4378677b)]
